@@ -1,0 +1,2 @@
+Tim đường trường đua dựng lại từ dữ liệu TUMFTM racetrack-database (LGPL-3.0), đã cắt đoạn và chỉnh lại.
+https://github.com/TUMFTM/racetrack-database
